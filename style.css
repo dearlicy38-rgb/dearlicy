@@ -1,0 +1,225 @@
+    body {
+      margin: 0;
+      background-color: #1a1a1a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      font-family: 'Special Elite', cursive;
+    }
+
+    .envelope {
+      position: relative;
+      width: 400px;
+      height: 270px;
+      background: #2e2e2e;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+      border-radius: 5px;
+      transition: opacity 0.5s ease;
+    }
+
+    /* Parte superior del sobre (triángulo) */
+    .envelope::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0;
+      height: 0;
+      border-left: 200px solid transparent;
+      border-right: 200px solid transparent;
+      border-bottom: 135px solid #4b4b4b;
+      z-index: 2;
+      transform: rotate(180deg);
+      border-radius: 5px;
+    }
+
+    /* Sello de corazón */
+    .heart {
+      position: absolute;
+      top: 40%;
+      left: 50%;
+      transform: translateX(-50%) rotate(-45deg);
+      width: 30px;
+      height: 30px;
+      background-color: #ff4d6d;
+      z-index: 3;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .heart:hover {
+      transform: translateX(-50%) rotate(-45deg) scale(1.1);
+      background-color: #ff073a;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background-color: #ff4d6d;
+      border-radius: 50%;
+      transition: background-color 0.3s ease;
+    }
+
+    .heart:hover::before,
+    .heart:hover::after {
+      background-color: #ff073a;
+    }
+
+    .heart::before {
+      top: -15px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: 15px;
+      top: 0;
+    }
+
+    /* Hoja de papel */
+    .paper {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 80vw;
+      height: 80vh;
+      background: #0d0d0d;
+      border: 2px solid #ff4d6d;
+      border-radius: 8px;
+      z-index: 4;
+      transform: translate(-50%, -50%) scale(0);
+      opacity: 0;
+      transition: transform 0.8s ease, opacity 0.8s ease;
+      padding: 30px;
+      box-sizing: border-box;
+      box-shadow: 0 0 15px rgba(255, 77, 109, 0.4);
+      overflow-y: auto;
+      color: #e6e6e6;
+      line-height: 1.6;
+    }
+
+    .paper-content {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* Cuando se activa la animación */
+    .envelope.hide {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .paper.show {
+      transform: translate(-50%, -50%) scale(1);
+      opacity: 1;
+    }
+
+    /* Estilo del texto */
+    h1 {
+      text-align: center;
+      color: #ff4d6d;
+      padding-bottom: 10px;
+      font-family: 'Rock Salt', cursive;
+      letter-spacing: 2px;
+      font-size: 2.2em;
+    }
+
+    h2 {
+      color: #ff4d6d;
+      border-left: 3px solid #ff4d6d;
+      padding-left: 10px;
+      margin-top: 30px;
+      font-family: 'Rock Salt', cursive;
+      letter-spacing: 1px;
+      font-size: 1.4em;
+    }
+
+    p {
+      margin-bottom: 20px;
+      font-size: 1.1em;
+      text-align: justify;
+    }
+
+    .signature {
+      text-align: right;
+      margin-top: 40px;
+      font-family: 'Rock Salt', cursive;
+      font-size: 1.4em;
+      color: #ff4d6d;
+    }
+
+    .date {
+      text-align: right;
+      color: #ff4d6d;
+      margin-top: 5px;
+      font-style: italic;
+    }
+
+    /* Efecto de papel */
+    .paper {
+      background-image:
+        radial-gradient(circle at 100% 100%, rgba(255, 77, 109, 0.1) 0%, transparent 20%),
+        radial-gradient(circle at 0% 0%, rgba(255, 77, 109, 0.1) 0%, transparent 20%);
+      background-color: #0d0d0d;
+    }
+
+    /* Personalización de la barra de scroll */
+    .paper::-webkit-scrollbar {
+      width: 10px;
+    }
+
+    .paper::-webkit-scrollbar-track {
+      background: #1a1a1a;
+      border-radius: 0 5px 5px 0;
+    }
+
+    .paper::-webkit-scrollbar-thumb {
+      background: #ff4d6d;
+      border-radius: 5px;
+    }
+
+    /* Elementos decorativos */
+    .heart-icon {
+      color: #ff4d6d;
+      font-size: 1.2em;
+      margin: 0 3px;
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(to right, transparent, #ff4d6d, transparent);
+      margin: 25px 0;
+    }
+
+    /* Responsividad */
+    @media (max-width: 768px) {
+      .paper {
+        width: 95vw;
+        height: 90vh;
+        padding: 15px;
+      }
+
+      h1 {
+        font-size: 1.8em;
+      }
+
+      .paper-content {
+        padding: 10px;
+      }
+
+      .envelope {
+        width: 300px;
+        height: 200px;
+      }
+
+      .envelope::before {
+        border-left: 150px solid transparent;
+        border-right: 150px solid transparent;
+        border-bottom: 100px solid #4b4b4b;
+      }
+    }

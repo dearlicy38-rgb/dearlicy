@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carta para Licy</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Rock+Salt&family=Special+Elite&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="envelope">
+    <div class="heart" id="heart"></div>
+  </div>
+
+  <div class="paper" id="paper">
+    <div class="paper-content">
+      <h1>Para Mi Amada Licy</h1>
+
+      <p>Dear Licy</p>
+
+      <p>Hola mi amooor, jsjsjs espero te guste esta carta, la hice con todo mi amor y la hice evidentemente pensando en
+        ti.</p>
+
+      <p>Es sorprendente como un mes (el mes de novios jsjsjs) ha pasado tan rápido. Como siempre me demuestras que todo
+        esto parece un sueño y el hecho de que todo pase tan rápido significa que esto es divertido, emocionante y muy
+        bonito. Lo nuestro es genial.</p>
+
+      <div class="divider"></div>
+
+      <h2>Lo Que Siento Por Ti</h2>
+
+      <p>Lo que me haces sentir es confuso ya que no puedo entender como me amas tal como soy, no pensé que existiera
+        una personita como tú. El hecho de que me ames tan incondicionalmente como lo haces me hace sentir seguro y me
+        hace amarte cada vez más, cada día te amo más cariño.</p>
+
+      <p>Toda esta relación ha sido genial, hemos tenido problemas como cualquier pareja pero, lo hemos podido
+        sobrellevar e incluso aprender de dichos problemas.</p>
+
+      <div class="divider"></div>
+
+      <h2>Nuestras Canciones</h2>
+
+      <p>Hay una canción que me recuerda a ti, bueno no sólo una canción, hay una gran variedad de canciones que me
+        recuerdan a ti, pero hay una que sobresale aparte de "Humanos Cómo Tú". La canción es "Check Yes, Juliet" de "We
+        The Kings", de hecho estoy escuchándola mientras escribo esta carta, so, "run baby run, forever we'll be you and
+        me" jsjsjs, lo entenderás hasta que la escuches. Lo único que te puedo decir es que esa canción habla de un amor
+        adolescente, como el nuestro, el cual es tan lindo como tú, como el nuestro.</p>
+
+      <p>Lo que tengo que decir en esta carta, aparte de lo que ya te he dicho es, "gracias", gracias amor por existir,
+        gracias por amarme, gracias por aceptarme, gracias por escuchar mis problemas, gracias por estar conmigo. El
+        estar conmigo no tiene que significar que estés aquí presente mientras escribo esta carta, sino, tenerme
+        presente sin importar la distancia.</p>
+
+      <p>Hay otra canción que me recuerda a ti, también la estoy escuchando jsjsjs. Es "Monitor" de "Volován", la
+        canción no nos describe al 100 por ciento porque ya somos novios y no te he mentido para estar solos, pero, lo
+        que nos separa es el monitor. Escucha la canción por favor para entender a lo que me refiero, "y la distancia de
+        la mala amor, solo te veo en el monitor".</p>
+
+      <div class="divider"></div>
+
+      <h2>Planesitos jeje</h2>
+
+      <p>Espero que este regreso a clases nos la pasemos muy unidos, te iré a visitar a la biblioteca cada que pueda
+        jeje.</p>
+
+      <p>Una cosa que quiero hacer es ver todas las películas que te gustan como lo es; la monja, annabelle, el conjuro
+        y todas las películas conectadas a esa saga que tanto le gusta a mi amorcito (tú).</p>
+
+      <div class="divider"></div>
+
+      <h2>Te Quiero</h2>
+
+      <p>Vaya, esto no lo planeé. Mientras estoy escribiendo esta carta se reprodujo la canción "te quiero" de "Los
+        Hombres G". Es muy lindo que mientras te escribo palabras bonitas, se reproduzcan también canciones bonitas.
+        Sólo te digo que el 27 te voy a besar en las mejillas porque te quiero, te quiero y te quiero, y no hago otra
+        cosa que pensar en ti.</p>
+
+      <p>Una de las últimas cosas que te quiero decir es, te amo amor, más de lo que esta carta lo pueda expresar,
+        porque siento que no podría describir con palabras lo que siento, pero si con acciones, voy a estar contigo
+        cariño, voy a tratar de protegerte, voy a hacerte sentir mejor cuando te pongas triste, porque te amo.</p>
+
+      <p>Lamento que mi habilidad de escritura no sea muy avanzada pero creí necesario darte esta carta para expresar
+        todo el amor que tengo hacia mi linda niña.</p>
+
+      <div class="divider"></div>
+
+      <p>Pero wenooooooo, te prometí un regalito (el 21 de agosto del 2025) y aquí lo tengo jsjsjs.</p>
+
+      <div class="signature">Con todo mi amor <span class="heart-icon">♥</span></div>
+      <div class="date">25 de agosto de 2025</div>
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const heart = document.getElementById('heart');
+      const envelope = document.querySelector('.envelope');
+      const paper = document.getElementById('paper');
+
+      heart.addEventListener('click', function () {
+        // Activar animación de desaparición del sobre
+        envelope.classList.add('hide');
+
+        // Activar animación de aparición de la hoja
+        setTimeout(function () {
+          paper.classList.add('show');
+        }, 300);
+      });
+    });
+  </script>
+</body>
+
+</html>
